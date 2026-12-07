@@ -1,5 +1,31 @@
 [
   {
+    "id": "Abu Dhabi",
+    "type": "carousel",
+    "category": "places",
+    "images": [
+      {
+        "thumb": "/photos/Abu Dhabi_0_thumb.jpg",
+        "full": "/photos/Abu Dhabi_0_full.jpg"
+      },
+      {
+        "thumb": "/photos/Abu Dhabi_1_thumb.jpg",
+        "full": "/photos/Abu Dhabi_1_full.jpg"
+      },
+      {
+        "thumb": "/photos/Abu Dhabi_2_thumb.jpg",
+        "full": "/photos/Abu Dhabi_2_full.jpg"
+      },
+      {
+        "thumb": "/photos/Abu Dhabi_3_thumb.jpg",
+        "full": "/photos/Abu Dhabi_3_full.jpg"
+      }
+    ],
+    "caption": "Abu Dhabi",
+    "likes": 0,
+    "timestamp": "2026-11-21T11:23:35.000Z"
+  },
+  {
     "id": "Mikayle",
     "type": "carousel",
     "category": "people",
